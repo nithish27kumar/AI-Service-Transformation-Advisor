@@ -1,0 +1,80 @@
+/* High-contrast overrides to fix washed-out UI elements */
+
+/* Tile/card surfaces */
+.recommendations .recommendation-card,
+.recommendation-card,
+.steps .step,
+.step,
+.value-prop-item,
+.hero-visual-card,
+.form-card,
+.advisory-section,
+.overview-item,
+.recommendation-card .rec-content,
+.rec-content,
+.card-preview,
+.card-details {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(148,163,184,0.18) !important;
+  backdrop-filter: none !important;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06) !important;
+  opacity: 1 !important;
+}
+
+/* Headings/titles inside tiles */
+.rec-title h3,
+.rec-content h3,
+.step-content h3,
+.section-header h2,
+.hero-title,
+.hero-subtitle,
+.form-card h2,
+.rec-number {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+/* Supporting text */
+.recommendation-card p,
+.rec-process,
+.section-lead,
+.value-prop-item p,
+.rec-content p,
+.form-info,
+.section-title p {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+
+/* Force readability for centered/placeholder labels */
+.recommendation-card .rec-title,
+.step-content {
+  text-align: left !important;
+}
+
+/* Ensure inputs and badges remain legible */
+.input,
+.badge,
+.badge-primary,
+.badge-success,
+.badge-highlight {
+  color: inherit !important;
+}
+
+/* Aggressive: force all children inside key tiles to be dark and fully opaque */
+.recommendation-card *,
+.recommendations *,
+.step *,
+.steps *,
+.rec-content *,
+.rec-title *,
+.hero-visual-card *,
+.value-prop-item * {
+  color: #0f172a !important;
+  opacity: 1 !important;
+  background: transparent !important;
+  text-shadow: none !important;
+}

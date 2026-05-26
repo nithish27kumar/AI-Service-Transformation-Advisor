@@ -1,0 +1,4 @@
+[lint]
+select = ["E", "F", "I", "UP"]
+ignore = []
+line-length = 100

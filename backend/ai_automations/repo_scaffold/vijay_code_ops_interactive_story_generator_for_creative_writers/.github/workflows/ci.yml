@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup runtime
+        run: echo "Configure project runtime here"
+      - name: Lint
+        run: echo "Run lint here"
+      - name: Test
+        run: echo "Run tests here"

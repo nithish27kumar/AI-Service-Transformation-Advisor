@@ -1,0 +1,27 @@
+{
+  "organization": "test",
+  "created_at": "2026-05-26T17:07:43.416570",
+  "automations": [
+    {
+      "name": "Use GitHub Copilot or TestGen AI to auto-generate comprehensive test cases",
+      "priority": "high",
+      "enabled": true
+    },
+    {
+      "name": "Copilot generates documentation from code, docstrings, and comments",
+      "priority": "high",
+      "enabled": true
+    },
+    {
+      "name": "Use Copilot for PR reviews and automated analysis tools",
+      "priority": "high",
+      "enabled": true
+    }
+  ],
+  "shared_config": {
+    "logging_level": "INFO",
+    "error_notifications": true,
+    "slack_webhook": "${SLACK_WEBHOOK_URL}",
+    "metrics_enabled": true
+  }
+}
